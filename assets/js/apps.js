@@ -28,6 +28,13 @@ window.APPS = [
             ar: "عمرك بدقة بالسنوات والشهور والأيام، مع أحداث تاريخية وقعت في يوم ميلادك." },
     tech: ["Flutter", "AdMob"],
     playStore: "https://play.google.com/store/apps/details?id=world.thecoder.agecalculator"
+  },
+  {
+    name: { en: "Complete Bus", ar: "أتوبيس كومبليت" },
+    desc: { en: "The classic paper word game, on mobile. One phone hosts a room and friends join over the same Wi-Fi or hotspot, with no internet or sign-up needed.",
+            ar: "لعبة الورقة والقلم الشهيرة على الموبايل. موبايل واحد ينشئ الغرفة والباقي ينضمون عبر نفس شبكة Wi-Fi أو نقطة الاتصال، بدون إنترنت أو تسجيل." },
+    tech: ["Flutter", "AdMob"],
+    playStore: "https://play.google.com/store/apps/details?id=com.aslogic.atobiscomplete"
   }
 ];
 
