@@ -21,6 +21,13 @@ window.APPS = [
             ar: "عرض ملفات PDF وتنظيمها وإدارتها في مكان واحد." },
     tech: ["Flutter"]
     // playStore: "https://play.google.com/store/apps/details?id=..."
+  },
+  {
+    name: { en: "Age Calculator", ar: "حاسبة العمر" },
+    desc: { en: "Calculates your exact age from any date you enter. No account needed.",
+            ar: "تحسب عمرك بدقة من أي تاريخ تدخله، بدون الحاجة إلى حساب." },
+    tech: ["Flutter", "AdMob"]
+    // playStore: "https://play.google.com/store/apps/details?id=..."
   }
 ];
 
