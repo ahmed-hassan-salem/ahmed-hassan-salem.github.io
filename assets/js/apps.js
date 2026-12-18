@@ -15,4 +15,16 @@
  * While this list is empty the section shows a "coming soon" card.
  */
 window.APPS = [
+  {
+    name: { en: "PDF Manager", ar: "مدير ملفات PDF" },
+    desc: { en: "View, organize and manage your PDF files in one place.",
+            ar: "عرض ملفات PDF وتنظيمها وإدارتها في مكان واحد." },
+    tech: ["Flutter"]
+    // playStore: "https://play.google.com/store/apps/details?id=..."
+  }
 ];
+
+/* Channel links. Leave a value empty to hide its icon. */
+window.SITE = {
+  youtube: ""   // e.g. "https://www.youtube.com/@your-channel"
+};

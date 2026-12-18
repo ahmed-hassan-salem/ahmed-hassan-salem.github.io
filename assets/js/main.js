@@ -104,6 +104,14 @@
   // "Download CV" opens the print dialog; the print stylesheet turns the page into a clean CV.
   document.getElementById('cvBtn').addEventListener('click', function () { window.print(); });
 
+  var yt = (window.SITE || {}).youtube;
+  if (yt) {
+    ['youtubeLink', 'youtubeBtn'].forEach(function (id) {
+      var a = document.getElementById(id);
+      if (a) { a.href = yt; a.hidden = false; }
+    });
+  }
+
   document.getElementById('year').textContent = new Date().getFullYear();
 
   applyLang(root.lang === 'ar' ? 'ar' : 'en');

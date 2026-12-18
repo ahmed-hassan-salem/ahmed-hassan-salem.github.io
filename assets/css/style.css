@@ -27,6 +27,7 @@
 html[lang="ar"] { --font: "Cairo", "Inter", system-ui, sans-serif; }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 body {
   margin: 0;
